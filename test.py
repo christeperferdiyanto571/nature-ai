@@ -1,0 +1,1 @@
+print('{"status": "success", "top_label": "KONEKSI BERHASIL", "confidence": 100, "classes": []}')
